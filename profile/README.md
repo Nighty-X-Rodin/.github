@@ -20,25 +20,8 @@
 
 ## Maintainer & Credits
 
-### Lead Device Maintainer
-
-<table border="0">
-  <tr>
-    <td align="center" valign="middle" width="80">
-      <a href="https://github.com/khalifam0">
-        <img src="https://github.com/khalifam0.png" width="70" height="70" style="border-radius: 50%;" alt="Nighty" />
-      </a>
-    </td>
-    <td valign="middle">
-      <h3 style="margin: 0 0 6px 0;">
-        <a href="https://github.com/khalifam0">Nighty</a>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <a href="https://t.me/khalifam0"><kbd>Telegram: @khalifam0</kbd></a>
-      </h3>
-      <i>Maintainer for POCO X7 Pro (rodin)</i>
-    </td>
-  </tr>
-</table>
+**Nighty**  
+[GitHub](https://github.com/khalifam0) · [Telegram](https://t.me/khalifam0)
 
 **Special Thanks For Base DT & References:**
 
@@ -48,9 +31,7 @@
 
 *   [Lufrz](https://github.com/lufrz) for miuicamera leica support
 *   [px-bin](https://github.com/px-bin) for the commits
-*   [Pong - Development](https://github.com/Pong-Development) for DolbyUI
-*   Dynamis
-*   [Ido](https://github.com/xyzuniverse) for fenrir
+*   [Ido](https://github.com/xyzuniverse) & [Dynamis](https://github.com/DynamisOp) for Fenrir
 
 ---
 
